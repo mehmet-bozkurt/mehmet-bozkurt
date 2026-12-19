@@ -1,8 +1,16 @@
+<a id="english"></a>
+
+<img src="assets/01-spencer-mansion.png" width="100%" alt="Spencer Mansion at night. A typewriter, brass key and photograph of the police station lie beside an open notebook.">
+
+<p align="center">
+  <strong>I · Where It All Began</strong><br>
+  <em>I found a key, a photograph, and a question I couldn’t leave unanswered.</em><br>
+  <em>Bir anahtar, bir fotoğraf ve cevapsız bırakamayacağım bir soru buldum.</em>
+</p>
+
 # Mehmet Bozkurt
 
 [English](#english) · [Türkçe](#turkce)
-
-<a id="english"></a>
 
 **Software Architect · Technical Lead · Full-Stack Developer**
 
@@ -52,9 +60,15 @@ When working with AI, I focus on preserving useful context and checking the resu
 
 Outside web development, I’m interested in game development, 3D printing, and robotics prototyping.
 
----
-
 <a id="turkce"></a>
+
+<img src="assets/02-raccoon-city.png" width="100%" alt="Rain falls on the deserted street outside the Raccoon City police station. The notebook now holds a second photograph of a distant village.">
+
+<p align="center">
+  <strong>II · Echoes of Raccoon City</strong><br>
+  <em>I found the place in the photograph. Nothing else was the same.</em><br>
+  <em>Fotoğraftaki yeri buldum. Geri kalan her şey değişmişti.</em>
+</p>
 
 ## Türkçe
 
@@ -108,4 +122,7 @@ Yapay zekâyla çalışırken yararlı bağlamı korumaya ve ortaya çıkan yaz�
 
 Web geliştirmenin dışında oyun geliştirme, 3D baskı ve robotik prototiplemeyle ilgileniyorum.
 
-[Başa dön ↑](#mehmet-bozkurt)
+<p align="center"><em>Progress saved. The investigation continues…</em><br>
+<em>İlerleme kaydedildi. Araştırma devam ediyor…</em></p>
+
+[Başa dön ↑](#english)
